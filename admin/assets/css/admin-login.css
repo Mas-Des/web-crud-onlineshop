@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f3f4f6;
+}
+
+/* ================= WRAPPER ================= */
+.login-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ================= LEFT ================= */
+.login-left {
+    flex: 1;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #fff;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.brand h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.brand p {
+    opacity: .85;
+    margin-top: 6px;
+}
+
+.tagline h3 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.tagline p {
+    opacity: .9;
+    line-height: 1.6;
+}
+
+/* ================= RIGHT ================= */
+.login-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    background: #fff;
+    padding: 40px;
+    width: 380px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.login-card h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+/* ================= ALERT ================= */
+.alert {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* ================= FORM ================= */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    border-color: #2563eb;
+}
+
+/* ================= BUTTON ================= */
+.btn-login {
+    width: 100%;
+    padding: 13px;
+    background: #2563eb;
+    border: none;
+    color: #fff;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-login:hover {
+    background: #1e40af;
+}
+
+/* ================= FOOTER ================= */
+.footer-text {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .login-left {
+        display: none;
+    }
+
+    .login-right {
+        flex: 1;
+    }
+}

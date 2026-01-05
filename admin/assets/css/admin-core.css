@@ -1,0 +1,14 @@
+.admin-panel {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #f4f6f9;
+    min-height: 100vh;
+    color: #1f2937;
+}
+
+.admin-panel * {
+    box-sizing: border-box;
+}
+
+.admin-panel a {
+    text-decoration: none;
+}
